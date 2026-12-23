@@ -249,3 +249,13 @@ a.ci:hover{border-color:rgba(94,224,240,.5);transform:translateX(6px)}
 .hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit}
 .hero h1 em .w>span{background:linear-gradient(120deg,#9df1fb,var(--ice) 45%,var(--ice2));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
 .hero h1 .w{padding-bottom:.08em;margin-bottom:-.08em}
+
+/* Ana görsel: tır sağda, yazı solda */
+@media(min-width:900px){
+  .hero-bg{overflow:hidden}
+  .hero h1{font-size:clamp(36px,4.1vw,60px);max-width:9.4em}
+  .hero p.lead{max-width:min(480px,36vw)}
+  .hero-bg img{position:absolute;left:20%;top:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+  .hero::before{background:linear-gradient(90deg,rgba(5,15,23,.92) 0%,rgba(5,15,23,.6) 36%,rgba(5,15,23,.04) 58%),linear-gradient(0deg,var(--ink) 0%,transparent 34%)}
+}
+@media(max-width:899px){.hero-bg img{object-position:58% 50%}}
