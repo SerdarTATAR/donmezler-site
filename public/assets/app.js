@@ -121,7 +121,7 @@
       if(g('tonaj'))L.push('Tonaj / palet: '+g('tonaj'));
       if(g('tarih'))L.push('Yükleme tarihi: '+g('tarih'));
       if(g('not'))L.push('Not: '+g('not'));
-      window.open('https://wa.me/905425145366?text='+encodeURIComponent(L.join('\n')),'_blank');
+      window.open('https://wa.me/905412659691?text='+encodeURIComponent(L.join('\n')),'_blank');
     });
   });
 })();
