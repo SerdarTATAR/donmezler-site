@@ -259,3 +259,8 @@ a.ci:hover{border-color:rgba(94,224,240,.5);transform:translateX(6px)}
   .hero::before{background:linear-gradient(90deg,rgba(5,15,23,.92) 0%,rgba(5,15,23,.6) 36%,rgba(5,15,23,.04) 58%),linear-gradient(0deg,var(--ink) 0%,transparent 34%)}
 }
 @media(max-width:899px){.hero-bg img{object-position:58% 50%}}
+
+/* Logo */
+.logo img{display:block;width:auto;height:54px}
+.ftr .logo img{height:76px}
+@media(max-width:899px){.logo img{height:44px}}
