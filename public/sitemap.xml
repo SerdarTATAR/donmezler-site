@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://donmezlertoptangida.com/</loc></url>
-  <url><loc>https://donmezlertoptangida.com/hizmetler</loc></url>
-  <url><loc>https://donmezlertoptangida.com/hakkinda</loc></url>
-  <url><loc>https://donmezlertoptangida.com/iletisim</loc></url>
+  <url>
+    <loc>https://donmezlertoptangida.com/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://donmezlertoptangida.com/hizmetler</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://donmezlertoptangida.com/hakkinda</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://donmezlertoptangida.com/iletisim</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
 </urlset>
